@@ -1,0 +1,412 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #111111;
+            line-height: 1.6;
+            max-width: 100vw;
+            overflow-x: hidden;
+        }
+
+        /* Шапка мобильная */
+        .mobile-header {
+            background-color: #111111;
+            padding: 1rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: #B8860B;
+        }
+
+        .mobile-actions {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .icon-btn {
+            background: none;
+            border: none;
+            color: #ffffff;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .icon-btn:hover {
+            color: #B8860B;
+        }
+
+        /* Мобильное меню */
+        .mobile-nav {
+            margin-top: 1rem;
+            display: none;
+        }
+
+        .mobile-nav.active {
+            display: block;
+        }
+
+        .mobile-nav ul {
+            list-style: none;
+            text-align: center;
+        }
+
+        .mobile-nav li {
+            margin-bottom: 0.8rem;
+        }
+
+        .mobile-nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+
+        .mobile-nav a:hover {
+            color: #B8860B;
+        }
+
+        /* Герой секция для мобильных */
+        .mobile-hero {
+            height: 100vh;
+            background: linear-gradient(135deg, rgba(17, 17, 17, 0.9) 0%, rgba(47, 47, 47, 0.8) 100%), 
+                        url('https://images.unsplash.com/photo-1590736969955-1d0c97c55caa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #ffffff;
+            padding: 0 8%;
+            margin-top: 60px;
+        }
+
+        .hero-content {
+            max-width: 100%;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            line-height: 1.3;
+        }
+
+        .hero p {
+            font-size: 1rem;
+            margin-bottom: 2.5rem;
+            color: #E5E4E2;
+            font-weight: 300;
+            line-height: 1.5;
+        }
+
+        .cta-button {
+            background-color: #B8860B;
+            color: #111111;
+            padding: 1.2rem 3rem;
+            border: none;
+            border-radius: 2px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            max-width: 280px;
+			margin-top: 20px;
+        }
+
+        .cta-button:hover {
+            background-color: #D4AF37;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(184, 134, 11, 0.3);
+        }
+
+        /* Секция коллекции для мобильных */
+        .mobile-collection {
+            padding: 4rem 5%;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+            color: #111111;
+        }
+
+        .section-header p {
+            color: #2F2F2F;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .mobile-products {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .mobile-product-card {
+            background: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .mobile-product-image {
+            width: 100%;
+            height: 200px;
+            background-color: #f8f8f8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        .product-placeholder {
+            width: 120px;
+            height: 150px;
+            background: linear-gradient(135deg, #f0f0f0, #e0e0e0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 0.7rem;
+            border-radius: 4px;
+        }
+
+        .mobile-product-info {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .mobile-product-info h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: #111111;
+        }
+
+        .mobile-product-info p {
+            color: #2F2F2F;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            line-height: 1.4;
+        }
+
+        .mobile-product-price {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #B8860B;
+            margin-bottom: 1.2rem;
+        }
+
+        .mobile-add-to-cart {
+            background-color: #111111;
+            color: #ffffff;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 2px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .mobile-add-to-cart:hover {
+            background-color: #B8860B;
+            color: #111111;
+        }
+
+        /* Преимущества для мобильных */
+        .mobile-features {
+            padding: 3rem 5%;
+            background-color: #f8f8f8;
+        }
+
+        .features-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 1.5rem;
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #B8860B;
+        }
+
+        .feature-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            margin-bottom: 0.8rem;
+            color: #111111;
+        }
+
+        .feature-card p {
+            color: #2F2F2F;
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+
+        /* Мобильный футер */
+        .mobile-footer {
+            background-color: #111111;
+            color: #ffffff;
+            padding: 3rem 5% 2rem;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-column h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            margin-bottom: 1.2rem;
+            color: #B8860B;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 0.7rem;
+        }
+
+        .footer-column a {
+            color: #E5E4E2;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-column a:hover {
+            color: #B8860B;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #2F2F2F;
+            color: #E5E4E2;
+            font-size: 0.8rem;
+        }
+
+        /* Мобильная навигация снизу */
+        .mobile-bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: #111111;
+            display: flex;
+            justify-content: space-around;
+            padding: 0.8rem 0;
+            border-top: 1px solid #2F2F2F;
+            z-index: 1000;
+        }
+
+        .nav-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: #E5E4E2;
+            text-decoration: none;
+            font-size: 0.7rem;
+            transition: color 0.3s ease;
+        }
+
+        .nav-item:hover {
+            color: #B8860B;
+        }
+
+        .nav-icon {
+            font-size: 1.2rem;
+            margin-bottom: 0.3rem;
+        }
+
+        /* Дополнительные стили для идеального мобильного отображения */
+        .main-content {
+            padding-bottom: 70px; /* Для нижней навигации */
+        }
+
+        /* Адаптация для очень маленьких экранов */
+        @media (max-width: 360px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .mobile-product-image {
+                height: 180px;
+            }
+            
+            .cta-button {
+                padding: 1rem 2rem;
+                font-size: 0.9rem;
+            }
+        }
+
+        /* Адаптация для высоких экранов */
+        @media (min-height: 800px) {
+            .mobile-hero {
+                height: 90vh;
+            }
+        }
+        img {
+            width: 120px;
+            height: 150px;
+            object-fit: cover;
+        }

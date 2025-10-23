@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musk Lions - Парфюмерия премиум-класса</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+
+</head>
+<body>
+    <!-- Мобильная шапка -->
+    <header class="mobile-header">
+        <div class="header-top">
+            <a href="#" class="logo">Musk<span>Lions</span></a>
+            <div class="mobile-actions">
+                <button class="icon-btn">🔍</button>
+                <button class="icon-btn" id="menuToggle">☰</button>
+            </div>
+        </div>
+        
+        <nav class="mobile-nav" id="mobileNav">
+            <ul>
+                <li><a href="#">Главная</a></li>
+                <li><a href="#">Коллекция</a></li>
+                <li><a href="#">Бренды</a></li>
+                <li><a href="#">О нас</a></li>
+                <li><a href="#">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="main-content">
+        <!-- Герой секция -->
+        <section class="mobile-hero">
+            <div class="hero-content">
+                <h1>Искусство аромата в каждой ноте</h1>
+                <p>Эксклюзивная коллекция нишевых духов, где каждая композиция — это история</p>
+                <button class="cta-button">Исследовать коллекцию</button>
+            </div>
+        </section>
+
+        <!-- Секция коллекции -->
+        <section class="mobile-collection">
+            <div class="section-header">
+                <h2>Избранные ароматы</h2>
+                <p>Подберите свой уникальный scent signature из нашей премиальной коллекции</p>
+            </div>
+            
+            <div class="mobile-products">
+                <!-- Продукт 1 -->
+                <div class="mobile-product-card">
+                    <div class="mobile-product-image">
+                        <div class="product-placeholder">
+                            <img src="assets/parfum-2.jpeg" alt="">
+                        </div>
+                    </div>
+                    <div class="mobile-product-info">
+                        <h3>Royal Musk</h3>
+                        <p>Благородный мускус с нотами сандала и ванили</p>
+                        <div class="mobile-product-price">12 500 ₽</div>
+                        <button class="mobile-add-to-cart">В корзину</button>
+                    </div>
+                </div>
+
+                <!-- Продукт 2 -->
+                <div class="mobile-product-card">
+                    <div class="mobile-product-image">
+                        <div class="product-placeholder">
+                            <img src="assets/parfum-3.jpeg" alt="">
+                        </div>
+                    </div>
+                    <div class="mobile-product-info">
+                        <h3>Amber Lion</h3>
+                        <p>Теплый амбер с восточными аккордами и пряностями</p>
+                        <div class="mobile-product-price">14 200 ₽</div>
+                        <button class="mobile-add-to-cart">В корзину</button>
+                    </div>
+                </div>
+
+                <!-- Продукт 3 -->
+                <div class="mobile-product-card">
+                    <div class="mobile-product-image">
+                        <div class="product-placeholder">
+                            <img src="assets/parfum-5.jpeg" alt="">
+                        </div>
+                    </div>
+                    <div class="mobile-product-info">
+                        <h3>Oud Essence</h3>
+                        <p>Глубокий уд с кожаными нотами и пачули</p>
+                        <div class="mobile-product-price">16 800 ₽</div>
+                        <button class="mobile-add-to-cart">В корзину</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Преимущества -->
+        <section class="mobile-features">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Быстрая доставка</h3>
+                    <p>Доставим ваш заказ в течение 1-2 дней по Москве</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎁</div>
+                    <h3>Пробники в подарок</h3>
+                    <p>К каждому заказу дарим пробники на выбор</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💎</div>
+                    <h3>Премиум качество</h3>
+                    <p>Только оригинальная продукция от брендов</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Футер -->
+        <footer class="mobile-footer">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Musk Lions</h4>
+                    <p style="color: #E5E4E2; font-size: 0.9rem; line-height: 1.5;">Парфюмерия премиум-класса для ценителей исключительного качества.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Контакты</h4>
+                    <ul>
+                        <li>+7 (999) 123-45-67</li>
+                        <li>info@musk-lions.ru</li>
+                        <li>Москва, ул. Арбат, 25</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2024 Musk Lions. Все права защищены.
+            </div>
+        </footer>
+    </div>
+
+    <!-- Мобильная навигация снизу -->
+    <nav class="mobile-bottom-nav">
+        <a href="#" class="nav-item">
+            <span class="nav-icon">🏠</span>
+            <span>Главная</span>
+        </a>
+        <a href="#" class="nav-item">
+            <span class="nav-icon">👑</span>
+            <span>Коллекция</span>
+        </a>
+        <a href="#" class="nav-item">
+            <span class="nav-icon">🔍</span>
+            <span>Поиск</span>
+        </a>
+        <a href="#" class="nav-item">
+            <span class="nav-icon">❤️</span>
+            <span>Избранное</span>
+        </a>
+        <a href="#" class="nav-item">
+            <span class="nav-icon">👤</span>
+            <span>Профиль</span>
+        </a>
+    </nav>
+
+    <script>
+        // Мобильное меню
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileNav = document.getElementById('mobileNav');
+
+        menuToggle.addEventListener('click', function() {
+            mobileNav.classList.toggle('active');
+        });
+
+        // Закрытие меню при клике вне его
+        document.addEventListener('click', function(event) {
+            if (!event.target.closest('.mobile-header')) {
+                mobileNav.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>
