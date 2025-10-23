@@ -6,24 +6,23 @@
         }
 
         body {
-            font-family: 'Raleway', sans-serif;
-            background-color: #0A0A0A;
-            color: #E5E4E2;
+            font-family: 'Open Sans', sans-serif;
+            background-color: #FDF6E3;
+            color: #2C1810;
             line-height: 1.6;
             max-width: 100vw;
             overflow-x: hidden;
         }
 
-        /* Темная шапка */
-        .dark-header {
-            background-color: rgba(10, 10, 10, 0.95);
+        /* Шапка в стиле гор */
+        .mountain-header {
+            background: linear-gradient(135deg, #2C1810 0%, #5D4037 100%);
             padding: 1.2rem 6%;
             position: fixed;
             width: 100%;
             top: 0;
             z-index: 1000;
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid #2C2C54;
+            border-bottom: 3px solid #D4AF37;
         }
 
         .header-top {
@@ -32,96 +31,98 @@
             align-items: center;
         }
 
-        .dark-logo {
-            font-family: 'Cinzel', serif;
+        .mountain-logo {
+            font-family: 'Philosopher', serif;
             font-size: 1.4rem;
             font-weight: 500;
-            color: #C0C0C0;
+            color: #FDF6E3;
             text-decoration: none;
-            letter-spacing: 2px;
+            letter-spacing: 1px;
         }
 
-        .dark-logo span {
+        .mountain-logo span {
             color: #D4AF37;
-            text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
         }
 
-        .dark-actions {
+        .mountain-actions {
             display: flex;
             gap: 1rem;
         }
 
-        .dark-btn {
+        .mountain-btn {
             background: none;
-            border: 1px solid #2C2C54;
-            color: #C0C0C0;
+            border: 1px solid #D4AF37;
+            color: #D4AF37;
             font-size: 1.1rem;
             cursor: pointer;
             padding: 0.5rem;
-            border-radius: 2px;
+            border-radius: 50%;
             transition: all 0.3s ease;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
-        .dark-btn:hover {
-            color: #D4AF37;
-            border-color: #D4AF37;
-            text-shadow: 0 0 8px rgba(212, 175, 55, 0.5);
+        .mountain-btn:hover {
+            background: #D4AF37;
+            color: #2C1810;
         }
 
-        /* Темное меню */
-        .dark-nav {
+        /* Меню в стиле горных узоров */
+        .mountain-nav {
             margin-top: 1.5rem;
             display: none;
-            background: rgba(42, 42, 84, 0.1);
+            background: rgba(253, 246, 227, 0.95);
             padding: 1.5rem;
-            border-radius: 4px;
-            backdrop-filter: blur(15px);
+            border-radius: 8px;
+            border: 1px solid #D4AF37;
         }
 
-        .dark-nav.active {
+        .mountain-nav.active {
             display: block;
-            animation: fadeIn 0.3s ease;
+            animation: slideDown 0.3s ease;
         }
 
-        @keyframes fadeIn {
+        @keyframes slideDown {
             from { opacity: 0; transform: translateY(-10px); }
             to { opacity: 1; transform: translateY(0); }
         }
 
-        .dark-nav ul {
+        .mountain-nav ul {
             list-style: none;
         }
 
-        .dark-nav li {
-            margin-bottom: 1.2rem;
-            border-bottom: 1px solid rgba(44, 44, 84, 0.3);
+        .mountain-nav li {
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #E8D5B7;
             padding-bottom: 1rem;
         }
 
-        .dark-nav a {
-            color: #C0C0C0;
+        .mountain-nav a {
+            color: #2C1810;
             text-decoration: none;
-            font-family: 'Cinzel', serif;
+            font-family: 'Philosopher', serif;
             font-size: 1rem;
-            letter-spacing: 1px;
             display: block;
             padding: 0.5rem 0;
             transition: all 0.3s ease;
         }
 
-        .dark-nav a:hover {
-            color: #D4AF37;
-            padding-left: 0.8rem;
-            text-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
+        .mountain-nav a:hover {
+            color: #5D4037;
+            padding-left: 0.5rem;
         }
 
-        /* Герой секция в темном стиле */
-        .dark-hero {
+        /* Герой секция с лошадьми и горами */
+        .mountain-hero {
             min-height: 100vh;
             background: 
-                radial-gradient(circle at 20% 50%, rgba(44, 44, 84, 0.4) 0%, transparent 50%),
-                radial-gradient(circle at 80% 20%, rgba(61, 11, 55, 0.3) 0%, transparent 50%),
-                linear-gradient(135deg, #0A0A0A 0%, #2C2C54 100%);
+                linear-gradient(135deg, rgba(44, 24, 16, 0.1) 0%, rgba(93, 64, 55, 0.1) 100%),
+                url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');
+            background-size: cover;
+            background-position: center;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -129,24 +130,16 @@
             padding: 0 8%;
             margin-top: 70px;
             position: relative;
-            overflow: hidden;
         }
 
-        .dark-hero::before {
+        .mountain-hero::before {
             content: '';
             position: absolute;
             top: 0;
             left: 0;
             right: 0;
             bottom: 0;
-            background: 
-                radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.1) 0%, transparent 50%);
-            animation: pulse 4s ease-in-out infinite;
-        }
-
-        @keyframes pulse {
-            0%, 100% { opacity: 0.3; }
-            50% { opacity: 0.6; }
+            background: rgba(253, 246, 227, 0.1);
         }
 
         .hero-content {
@@ -156,140 +149,123 @@
         }
 
         .hero-title {
-            font-family: 'Cinzel', serif;
-            font-size: 2.5rem;
+            font-family: 'Philosopher', serif;
+            font-size: 2.3rem;
             font-weight: 500;
             margin-bottom: 1.5rem;
             line-height: 1.2;
-            color: #D4AF37;
-            text-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
-            letter-spacing: 1px;
+            color: #2C1810;
+            text-shadow: 2px 2px 4px rgba(253, 246, 227, 0.8);
         }
 
         .hero-subtitle {
             font-size: 1.1rem;
             margin-bottom: 2.5rem;
-            color: #C0C0C0;
-            font-weight: 300;
+            color: #5D4037;
+            font-weight: 400;
             line-height: 1.5;
-            text-shadow: 0 0 10px rgba(192, 192, 192, 0.2);
         }
 
-        .dark-cta {
-            background: transparent;
-            color: #D4AF37;
+        .mountain-cta {
+            background: #5D4037;
+            color: #FDF6E3;
             padding: 1.2rem 2.5rem;
-            border: 1px solid #D4AF37;
-            font-family: 'Cinzel', serif;
-            font-size: 0.9rem;
-            letter-spacing: 2px;
+            border: none;
+            border-radius: 30px;
+            font-family: 'Philosopher', serif;
+            font-size: 1rem;
             cursor: pointer;
             transition: all 0.3s ease;
             display: inline-block;
             text-decoration: none;
-            text-transform: uppercase;
             position: relative;
             overflow: hidden;
         }
 
-        .dark-cta::before {
+        .mountain-cta::before {
             content: '';
             position: absolute;
             top: 0;
             left: -100%;
             width: 100%;
             height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.2), transparent);
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.3), transparent);
             transition: left 0.5s ease;
         }
 
-        .dark-cta:hover::before {
+        .mountain-cta:hover::before {
             left: 100%;
         }
 
-        .dark-cta:hover {
-            background: rgba(212, 175, 55, 0.1);
-            box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+        .mountain-cta:hover {
+            background: #2C1810;
             transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(93, 64, 55, 0.3);
         }
 
-        /* Секция коллекции в темном стиле */
-        .dark-collection {
+        /* Секция коллекции в стиле горного воздуха */
+        .mountain-collection {
             padding: 4rem 6%;
-            background: linear-gradient(180deg, #0A0A0A 0%, #2C2C54 100%);
-            position: relative;
+            background: linear-gradient(180deg, #FDF6E3 0%, #F5E8C8 100%);
         }
 
-        .dark-collection::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 1px;
-            background: linear-gradient(90deg, transparent, #D4AF37, transparent);
-        }
-
-        .dark-section-header {
+        .mountain-section-header {
             text-align: center;
             margin-bottom: 3rem;
             padding: 2rem 0;
         }
 
-        .dark-section-header h2 {
-            font-family: 'Cinzel', serif;
+        .mountain-section-header h2 {
+            font-family: 'Philosopher', serif;
             font-size: 1.8rem;
             font-weight: 500;
             margin-bottom: 1rem;
-            color: #D4AF37;
-            letter-spacing: 1px;
+            color: #2C1810;
         }
 
-        .dark-section-header p {
-            color: #C0C0C0;
+        .mountain-section-header p {
+            color: #5D4037;
             font-size: 1rem;
-            font-weight: 300;
             max-width: 500px;
             margin: 0 auto;
         }
 
-        .dark-products {
+        .mountain-products {
             display: flex;
             flex-direction: column;
             gap: 2.5rem;
         }
 
-        .dark-product-card {
-            background: rgba(42, 42, 84, 0.2);
-            border: 1px solid rgba(44, 44, 84, 0.5);
-            border-radius: 4px;
+        .mountain-product-card {
+            background: #FFFFFF;
+            border-radius: 12px;
             padding: 0;
             transition: all 0.3s ease;
             position: relative;
             overflow: hidden;
-            backdrop-filter: blur(10px);
+            box-shadow: 0 5px 20px rgba(44, 24, 16, 0.1);
+            border: 1px solid #E8D5B7;
         }
 
-        .dark-product-card::before {
+        .mountain-product-card::before {
             content: '';
             position: absolute;
             top: 0;
             left: 0;
             right: 0;
-            height: 1px;
-            background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+            height: 3px;
+            background: linear-gradient(90deg, #2C1810, #D4AF37, #2C1810);
         }
 
-        .dark-product-card:hover {
+        .mountain-product-card:hover {
             transform: translateY(-5px);
-            border-color: #D4AF37;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            box-shadow: 0 15px 30px rgba(44, 24, 16, 0.15);
         }
 
-        .dark-product-image {
+        .mountain-product-image {
             width: 100%;
-            height: 250px;
-            background: linear-gradient(135deg, #2C2C54, #0A0A0A);
+            height: 220px;
+            background: linear-gradient(135deg, #F5E8C8, #E8D5B7);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -297,235 +273,182 @@
             position: relative;
         }
 
-        .dark-product-image::after {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: radial-gradient(circle at center, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
-            opacity: 0;
-            transition: opacity 0.3s ease;
+        .mountain-placeholder {
+            width: 170px;
+            height: 150px;
+            border: 2px solid #E8D5B7;
+            background-color: #FFFFFF;
+            padding: 5px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(44, 24, 16, 0.1);
         }
 
-        .dark-product-card:hover .dark-product-image::after {
-            opacity: 1;
-        }
-
-        .dark-placeholder {
-            width: 130px;
-            height: 170px;
-            background: linear-gradient(135deg, rgba(44, 44, 84, 0.8), rgba(10, 10, 10, 0.9));
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #D4AF37;
-            font-family: 'Cinzel', serif;
-            font-size: 0.8rem;
-            text-align: center;
-            padding: 1rem;
-            border: 1px solid rgba(212, 175, 55, 0.3);
-            border-radius: 2px;
-            text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
-        }
-
-        .dark-product-info {
+        .mountain-product-info {
             padding: 1.8rem;
         }
 
-        .dark-product-info h3 {
-            font-family: 'Cinzel', serif;
+        .mountain-product-info h3 {
+            font-family: 'Philosopher', serif;
             font-size: 1.3rem;
             margin-bottom: 0.8rem;
-            color: #D4AF37;
-            letter-spacing: 0.5px;
+            color: #2C1810;
         }
 
-        .dark-product-info p {
-            color: #C0C0C0;
+        .mountain-product-info p {
+            color: #5D4037;
             font-size: 0.9rem;
             margin-bottom: 1.2rem;
             line-height: 1.4;
             font-weight: 300;
         }
 
-        .dark-product-price {
-            font-family: 'Cinzel', serif;
+        .mountain-product-price {
+            font-family: 'Philosopher', serif;
             font-size: 1.4rem;
-            color: #D4AF37;
+            color: #2C1810;
             margin-bottom: 1.2rem;
             text-align: center;
-            text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+            font-weight: 500;
         }
 
-        .dark-add-to-cart {
-            background: transparent;
-            color: #D4AF37;
-            border: 1px solid #D4AF37;
+        .mountain-add-to-cart {
+            background: #2C1810;
+            color: #FDF6E3;
+            border: none;
             padding: 1rem 2rem;
-            font-family: 'Cinzel', serif;
-            font-size: 0.8rem;
-            letter-spacing: 1px;
+            border-radius: 25px;
+            font-family: 'Philosopher', serif;
+            font-size: 0.9rem;
             cursor: pointer;
             transition: all 0.3s ease;
             width: 100%;
-            text-transform: uppercase;
-            position: relative;
-            overflow: hidden;
         }
 
-        .dark-add-to-cart:hover {
-            background: rgba(212, 175, 55, 0.1);
-            box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
+        .mountain-add-to-cart:hover {
+            background: #5D4037;
+            transform: translateY(-2px);
         }
 
-        /* Темные преимущества */
-        .dark-features {
+        /* Преимущества в стиле горных традиций */
+        .mountain-features {
             padding: 4rem 6%;
-            background: linear-gradient(180deg, #2C2C54 0%, #0A0A0A 100%);
-            position: relative;
+            background: linear-gradient(135deg, #2C1810 0%, #5D4037 100%);
+            color: #FDF6E3;
         }
 
-        .dark-features::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 1px;
-            background: linear-gradient(90deg, transparent, #D4AF37, transparent);
-        }
-
-        .dark-features-grid {
+        .mountain-features-grid {
             display: flex;
             flex-direction: column;
             gap: 2.5rem;
         }
 
-        .dark-feature-card {
-            background: rgba(42, 42, 84, 0.2);
+        .mountain-feature-card {
+            background: rgba(253, 246, 227, 0.1);
             padding: 2rem;
-            border: 1px solid rgba(44, 44, 84, 0.5);
-            border-radius: 4px;
+            border-radius: 12px;
             text-align: center;
             backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.3);
             transition: all 0.3s ease;
         }
 
-        .dark-feature-card:hover {
-            border-color: #D4AF37;
+        .mountain-feature-card:hover {
             transform: translateY(-3px);
+            border-color: #D4AF37;
         }
 
-        .dark-feature-icon {
-            font-size: 2.2rem;
+        .mountain-feature-icon {
+            font-size: 2.5rem;
             margin-bottom: 1.2rem;
             color: #D4AF37;
-            text-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
         }
 
-        .dark-feature-card h3 {
-            font-family: 'Cinzel', serif;
+        .mountain-feature-card h3 {
+            font-family: 'Philosopher', serif;
             font-size: 1.2rem;
             margin-bottom: 1rem;
-            color: #D4AF37;
-            letter-spacing: 0.5px;
+            color: #FDF6E3;
         }
 
-        .dark-feature-card p {
-            color: #C0C0C0;
+        .mountain-feature-card p {
+            color: #E8D5B7;
             font-size: 0.9rem;
             line-height: 1.4;
             font-weight: 300;
         }
 
-        /* Темный футер */
-        .dark-footer {
-            background: #0A0A0A;
-            color: #C0C0C0;
+        /* Футер в стиле горного подножия */
+        .mountain-footer {
+            background: #2C1810;
+            color: #FDF6E3;
             padding: 3rem 6% 2rem;
-            border-top: 1px solid #2C2C54;
-            position: relative;
+            border-top: 3px solid #D4AF37;
         }
 
-        .dark-footer::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 1px;
-            background: linear-gradient(90deg, transparent, #D4AF37, transparent);
-        }
-
-        .dark-footer-content {
+        .mountain-footer-content {
             display: flex;
             flex-direction: column;
             gap: 2.5rem;
             margin-bottom: 2rem;
         }
 
-        .dark-footer-column h4 {
-            font-family: 'Cinzel', serif;
+        .mountain-footer-column h4 {
+            font-family: 'Philosopher', serif;
             font-size: 1.2rem;
             margin-bottom: 1.2rem;
             color: #D4AF37;
-            letter-spacing: 1px;
         }
 
-        .dark-footer-column ul {
+        .mountain-footer-column ul {
             list-style: none;
         }
 
-        .dark-footer-column ul li {
+        .mountain-footer-column ul li {
             margin-bottom: 0.8rem;
             padding-bottom: 0.8rem;
-            border-bottom: 1px solid rgba(44, 44, 84, 0.3);
+            border-bottom: 1px solid #5D4037;
         }
 
-        .dark-footer-column a {
-            color: #C0C0C0;
+        .mountain-footer-column a {
+            color: #E8D5B7;
             text-decoration: none;
             font-size: 0.9rem;
             transition: all 0.3s ease;
             font-weight: 300;
         }
 
-        .dark-footer-column a:hover {
+        .mountain-footer-column a:hover {
             color: #D4AF37;
-            text-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
         }
 
-        .dark-copyright {
+        .mountain-copyright {
             text-align: center;
             padding-top: 2rem;
-            border-top: 1px solid #2C2C54;
-            color: #C0C0C0;
+            border-top: 1px solid #5D4037;
+            color: #E8D5B7;
             font-size: 0.8rem;
             font-weight: 300;
         }
 
-        /* Темная нижняя навигация */
-        .dark-bottom-nav {
+        /* Нижняя навигация в стиле горных троп */
+        .mountain-bottom-nav {
             position: fixed;
             bottom: 0;
             left: 0;
             right: 0;
-            background: rgba(10, 10, 10, 0.95);
+            background: #2C1810;
             display: flex;
             justify-content: space-around;
             padding: 0.8rem 0;
-            border-top: 1px solid #2C2C54;
+            border-top: 2px solid #D4AF37;
             z-index: 1000;
-            backdrop-filter: blur(15px);
         }
 
-        .dark-nav-item {
+        .mountain-nav-item {
             display: flex;
             flex-direction: column;
             align-items: center;
-            color: #C0C0C0;
+            color: #E8D5B7;
             text-decoration: none;
             font-size: 0.7rem;
             font-weight: 300;
@@ -533,13 +456,12 @@
             padding: 0.3rem;
         }
 
-        .dark-nav-item:hover {
+        .mountain-nav-item:hover {
             color: #D4AF37;
-            text-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
         }
 
-        .dark-nav-icon {
-            font-size: 1.1rem;
+        .mountain-nav-icon {
+            font-size: 1.2rem;
             margin-bottom: 0.3rem;
         }
 
@@ -551,31 +473,32 @@
         /* Адаптация для очень маленьких экранов */
         @media (max-width: 360px) {
             .hero-title {
-                font-size: 2rem;
+                font-size: 1.9rem;
             }
             
-            .dark-product-image {
-                height: 220px;
+            .mountain-product-image {
+                height: 200px;
             }
             
-            .dark-cta {
+            .mountain-cta {
                 padding: 1rem 2rem;
-                font-size: 0.8rem;
+                font-size: 0.9rem;
             }
         }
 
-        /* Анимации */
-        @keyframes glow {
-            0%, 100% { text-shadow: 0 0 10px rgba(212, 175, 55, 0.5); }
-            50% { text-shadow: 0 0 20px rgba(212, 175, 55, 0.8), 0 0 30px rgba(212, 175, 55, 0.4); }
+        /* Специальные элементы для чеченского стиля */
+        .chechen-pattern {
+            background-image: 
+                radial-gradient(circle at 25% 25%, rgba(212, 175, 55, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 75% 75%, rgba(93, 64, 55, 0.1) 0%, transparent 50%);
         }
 
-        .glowing-text {
-            animation: glow 2s ease-in-out infinite;
-        }
 
         img {
-            width: 200px;
-            height: 230px;
+            width: 100%;
+            height: 100%;
             object-fit: cover;
+            border-radius: 8px;
         }
+
+        
